@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUDScope – HTML MediaPanel</title>
+
+    <!-- Etiqueta requerida -->
+
+
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        table, th, td { border: 1px solid #444; border-collapse: collapse; padding: 6px; }
+        nav a { margin-right: 15px; }
+        img { border: 1px solid #ccc; }
+        aside { background: #f5f5f5; padding: 10px; border-left: 4px solid #777; margin: 15px 0; }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CRUDScope – HTML MediaPanel</h1>
+    <p>Panel estático que simula un sistema <abbr title="Crear, Leer, Actualizar y Eliminar">CRUD</abbr> para gestionar tareas.</p>
+</header>
+
+<nav>
+    <a href="#crear">Crear</a>
+    <a href="#listado">Listado</a>
+    <a href="#multimedia">Multimedia</a>
+    <a href="#acerca">Acerca de</a>
+</nav>
+
+<main>
+
+    <!-- SECCIÓN CREAR -->
+    <section id="crear">
+        <h2>Crear tarea</h2>
+
+        <p>En esta sección puedes <strong>simular</strong> la creación de una nueva tarea dentro del sistema. 
+           Este formulario es solo <em>demostrativo</em> y no tiene funcionalidad real.</p>
+
+        <form>
+            <label>Título de la tarea:
+                <input type="text" name="titulo" required>
+            </label>
+            <br><br>
+
+            <label>Prioridad:
+                <input type="number" name="prioridad" min="1" max="5">
+            </label>
+            <br><br>
+
+            <label>Fecha límite:
+                <input type="date" name="fecha">
+            </label>
+            <br><br>
+
+            <label>Descripción:</label><br>
+            <textarea name="descripcion" rows="4" cols="40"></textarea>
+            <br><br>
+
+            <button type="submit">Crear tarea</button>
+        </form>
+
+        <ol>
+            <h3>Pasos para registrar una tarea</h3>
+            <li>Escribir un título válido.</li>
+            <li>Seleccionar prioridad.</li>
+            <li>Describir brevemente la tarea.</li>
+            <li>Enviar el formulario.</li>
+        </ol>
+
+        <aside>
+            <h3>Tip rápido</h3>
+            <p>Las tareas con prioridad alta se muestran marcadas con <mark>color destacado</mark>.
+               Usa prioridades del <span>1 al 5</span> para organizar mejor tu día.</p>
+        </aside>
+    </section>
+
+    <!-- SECCIÓN LISTADO -->
+    <section id="listado">
+        <h2>Listado de tareas</h2>
+
+        <p>A continuación se muestran algunas tareas de ejemplo con su fecha de creación usando la etiqueta 
+           <time datetime="2025-01-20">20 de enero de 2025</time>.</p>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Tarea</th>
+                <th>Prioridad</th>
+                <th>Acciones</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Preparar informe</td>
+                <td>Alta</td>
+                <td>
+                    <button>Actualizar</button> |
+                    <a href="#">Eliminar</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Revisar correos</td>
+                <td>Media</td>
+                <td>
+                    <button>Actualizar</button> |
+                    <a href="#">Eliminar</a>
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Planificar reunión</td>
+                <td>Baja</td>
+                <td>
+                    <button>Actualizar</button> |
+                    <a href="#">Eliminar</a>
+                </td>
+            </tr>
+        </table>
+
+        <ul>
+            <h3>Tipos de tarea</h3>
+            <li>Administrativa</li>
+            <li>Personal</li>
+            <li>Urgente</li>
+        </ul>
+    </section>
+
+    <!-- ARTÍCULO -->
+    <article>
+        <h3>Artículo destacado: Ejemplo de tarea</h3>
+        <p>Esta es una descripción de <u>una tarea ejemplo</u> que aparece como artículo individual dentro del sistema.</p>
+    </article>
+
+    <!-- MULTIMEDIA -->
+    <section id="multimedia">
+        <h2>Multimedia del sistema</h2>
+
+        <h3>Imagen ilustrativa</h3>
+       <img src="./img.png" alt="Imagen">
+
+        <h3>Audio explicativo</h3>
+        <audio controls>
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            Tu navegador no soporta la etiqueta de audio.
+        </audio>
+
+        <h3>Video demostrativo</h3>
+        <video controls width="400" poster="https://via.placeholder.com/400x200">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta de video.
+        </video>
+    </section>
+
+    <!-- ACERCA DE -->
+    <section id="acerca">
+        <h2>Acerca de</h2>
+        <p>Este proyecto fue creado para practicar el uso de etiquetas <em>semánticas</em> y 
+           <em>multimedia</em> de HTML dentro de un panel tipo CRUD.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Proyecto realizado por:</p>
+    <address>
+        Nombre del autor<br>
+        Ciudad, País<br>
+        Contacto: correo@ejemplo.com
+    </address>
+    <p>&copy; 2025</p>
+</footer>
+
+</body>
+</html>
